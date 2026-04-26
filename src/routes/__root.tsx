@@ -31,14 +31,14 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "خدمة التنظيف - Cleaning Services" },
+      { name: "description", content: "خدمات تنظيف احترافية وموثوقة لعملائنا الكرام" },
+      { name: "author", content: "Cleaning Services Team" },
+      { property: "og:title", content: "خدمة التنظيف - Cleaning Services" },
+      { property: "og:description", content: "خدمات تنظيف احترافية وموثوقة لعملائنا الكرام" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:site", content: "@CleaningServices" },
     ],
     links: [
       {
